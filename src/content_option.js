@@ -100,9 +100,9 @@ const contactConfig = {
     YOUR_FONE: "7012402606",
     description:
         "Feel free to reach out for collaborations, freelance projects, or job opportunities.",
-    YOUR_SERVICE_ID: "service_id",
-    YOUR_TEMPLATE_ID: "template_id",
-    YOUR_USER_ID: "user_id",
+    YOUR_SERVICE_ID: "service_i6f3aj1",
+    YOUR_TEMPLATE_ID: "template_redp1qy",
+    YOUR_USER_ID: "KLsC8wpRA9dg-FyxA",
 };
 
 const socialprofils = {
